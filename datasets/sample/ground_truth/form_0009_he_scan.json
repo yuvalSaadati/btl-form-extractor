@@ -1,0 +1,49 @@
+{
+  "lastName": "ישראלי",
+  "firstName": "יעל",
+  "idNumber": "000876854",
+  "gender": "נקבה",
+  "dateOfBirth": {
+    "day": "10",
+    "month": "10",
+    "year": "1996"
+  },
+  "address": {
+    "street": "הדקל",
+    "houseNumber": "85",
+    "entrance": "B",
+    "apartment": "12",
+    "city": "רחובות",
+    "postalCode": "7897151",
+    "poBox": ""
+  },
+  "landlinePhone": "030001545",
+  "mobilePhone": "0500003119",
+  "jobType": "אריזה",
+  "dateOfInjury": {
+    "day": "20",
+    "month": "09",
+    "year": "2024"
+  },
+  "timeOfInjury": "10:15",
+  "accidentLocation": "תאונה בדרך ללא רכב",
+  "accidentAddress": "רחוב הדקל 12 אשקלון",
+  "accidentDescription": "נפגעתי בעת הרמת ארגז",
+  "injuredBodyPart": "ברך שמאל",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "21",
+    "month": "09",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "22",
+    "month": "09",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "כללית",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "2468"
+  }
+}

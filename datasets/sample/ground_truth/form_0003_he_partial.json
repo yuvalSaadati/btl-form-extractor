@@ -1,0 +1,49 @@
+{
+  "lastName": "כהן",
+  "firstName": "אורי",
+  "idNumber": "000060079",
+  "gender": "",
+  "dateOfBirth": {
+    "day": "",
+    "month": "03",
+    "year": "1985"
+  },
+  "address": {
+    "street": "הזית",
+    "houseNumber": "48",
+    "entrance": "",
+    "apartment": "7",
+    "city": "באר שבע",
+    "postalCode": "2197935",
+    "poBox": ""
+  },
+  "landlinePhone": "",
+  "mobilePhone": "0500007428",
+  "jobType": "טכנאות",
+  "dateOfInjury": {
+    "day": "22",
+    "month": "10",
+    "year": "2024"
+  },
+  "timeOfInjury": "11:00",
+  "accidentLocation": "אחר",
+  "accidentAddress": "",
+  "accidentDescription": "",
+  "injuredBodyPart": "ברך שמאל",
+  "signature": "",
+  "formFillingDate": {
+    "day": "23",
+    "month": "10",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "",
+    "month": "",
+    "year": ""
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "",
+    "natureOfAccident": "",
+    "medicalDiagnoses": ""
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "lastName": "Testman",
+  "firstName": "Anna",
+  "idNumber": "000353839",
+  "gender": "",
+  "dateOfBirth": {
+    "day": "",
+    "month": "12",
+    "year": "1999"
+  },
+  "address": {
+    "street": "Palm",
+    "houseNumber": "28",
+    "entrance": "",
+    "apartment": "7",
+    "city": "Beer Sheva",
+    "postalCode": "7637601",
+    "poBox": ""
+  },
+  "landlinePhone": "",
+  "mobilePhone": "0500006572",
+  "jobType": "Carpentry",
+  "dateOfInjury": {
+    "day": "24",
+    "month": "03",
+    "year": "2024"
+  },
+  "timeOfInjury": "10:30",
+  "accidentLocation": "תאונה בדרך ללא רכב",
+  "accidentAddress": "",
+  "accidentDescription": "",
+  "injuredBodyPart": "Left knee",
+  "signature": "",
+  "formFillingDate": {
+    "day": "25",
+    "month": "03",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "",
+    "month": "",
+    "year": ""
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "",
+    "natureOfAccident": "",
+    "medicalDiagnoses": ""
+  }
+}

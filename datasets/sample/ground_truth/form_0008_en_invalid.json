@@ -1,0 +1,49 @@
+{
+  "lastName": "Barak",
+  "firstName": "Sarah",
+  "idNumber": "000522970",
+  "gender": "נקבה",
+  "dateOfBirth": {
+    "day": "31",
+    "month": "02",
+    "year": "1990"
+  },
+  "address": {
+    "street": "Olive",
+    "houseNumber": "76",
+    "entrance": "A",
+    "apartment": "1",
+    "city": "Ashkelon",
+    "postalCode": "1987737",
+    "poBox": ""
+  },
+  "landlinePhone": "030000344",
+  "mobilePhone": "0500005539",
+  "jobType": "Carpentry",
+  "dateOfInjury": {
+    "day": "03",
+    "month": "10",
+    "year": "2024"
+  },
+  "timeOfInjury": "14:45",
+  "accidentLocation": "ת. דרכים בעבודה",
+  "accidentAddress": "12 Palm Street, Ashkelon",
+  "accidentDescription": "Slipped and fell while working",
+  "injuredBodyPart": "Right hand",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "04",
+    "month": "10",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "05",
+    "month": "10",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "כללית",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "1234"
+  }
+}

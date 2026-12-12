@@ -1,0 +1,49 @@
+{
+  "lastName": "ברק",
+  "firstName": "נועה",
+  "idNumber": "000764852",
+  "gender": "נקבה",
+  "dateOfBirth": {
+    "day": "30",
+    "month": "11",
+    "year": "1992"
+  },
+  "address": {
+    "street": "",
+    "houseNumber": "",
+    "entrance": "",
+    "apartment": "",
+    "city": "אשקלון",
+    "postalCode": "7455324",
+    "poBox": "8769"
+  },
+  "landlinePhone": "030002504",
+  "mobilePhone": "0500001796",
+  "jobType": "טכנאות",
+  "dateOfInjury": {
+    "day": "14",
+    "month": "10",
+    "year": "2024"
+  },
+  "timeOfInjury": "12:15",
+  "accidentLocation": "תאונה בדרך ללא רכב",
+  "accidentAddress": "רחוב הזית 7 חיפה",
+  "accidentDescription": "החלקתי בזמן העבודה ונפלתי",
+  "injuredBodyPart": "יד ימין",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "15",
+    "month": "10",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "16",
+    "month": "10",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "הנפגע אינו חבר בקופת חולים",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "5678"
+  }
+}

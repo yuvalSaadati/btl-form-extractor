@@ -1,0 +1,10 @@
+azure-ai-documentintelligence==1.0.2
+openai>=1.55,<3
+pydantic>=2.8,<3
+python-dotenv>=1.0,<2
+streamlit>=1.40,<2
+pytest>=8,<10
+PyMuPDF>=1.24,<2
+
+Pillow>=10.4,<13
+python-bidi>=0.6,<1

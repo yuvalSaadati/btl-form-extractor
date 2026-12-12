@@ -1,0 +1,49 @@
+{
+  "lastName": "Testman",
+  "firstName": "David",
+  "idNumber": "000659102",
+  "gender": "זכר",
+  "dateOfBirth": {
+    "day": "28",
+    "month": "10",
+    "year": "1998"
+  },
+  "address": {
+    "street": "Oak",
+    "houseNumber": "16",
+    "entrance": "A",
+    "apartment": "19",
+    "city": "Ashkelon",
+    "postalCode": "2375453",
+    "poBox": ""
+  },
+  "landlinePhone": "030003853",
+  "mobilePhone": "0500001113",
+  "jobType": "Carpentry",
+  "dateOfInjury": {
+    "day": "30",
+    "month": "01",
+    "year": "2024"
+  },
+  "timeOfInjury": "09:00",
+  "accidentLocation": "תאונה בדרך ללא רכב",
+  "accidentAddress": "12 Palm Street, Ashkelon",
+  "accidentDescription": "Slipped and fell while working",
+  "injuredBodyPart": "Lower back",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "31",
+    "month": "01",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "01",
+    "month": "02",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "הנפגע אינו חבר בקופת חולים",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "2468"
+  }
+}

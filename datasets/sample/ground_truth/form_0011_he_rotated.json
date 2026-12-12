@@ -1,0 +1,49 @@
+{
+  "lastName": "ברק",
+  "firstName": "תמר",
+  "idNumber": "000280172",
+  "gender": "נקבה",
+  "dateOfBirth": {
+    "day": "27",
+    "month": "12",
+    "year": "1992"
+  },
+  "address": {
+    "street": "הגפן",
+    "houseNumber": "90",
+    "entrance": "B",
+    "apartment": "5",
+    "city": "חיפה",
+    "postalCode": "5977931",
+    "poBox": ""
+  },
+  "landlinePhone": "030004673",
+  "mobilePhone": "0500007454",
+  "jobType": "אריזה",
+  "dateOfInjury": {
+    "day": "27",
+    "month": "07",
+    "year": "2024"
+  },
+  "timeOfInjury": "07:15",
+  "accidentLocation": "ת. דרכים בעבודה",
+  "accidentAddress": "רחוב הדקל 12 אשקלון",
+  "accidentDescription": "נפגעתי בעת הרמת ארגז",
+  "injuredBodyPart": "ברך שמאל",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "28",
+    "month": "07",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "29",
+    "month": "07",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "כללית",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "2468"
+  }
+}

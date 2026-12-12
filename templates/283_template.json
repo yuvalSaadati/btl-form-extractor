@@ -1,0 +1,654 @@
+{
+  "form_type": "BTL-283 (05.2010)",
+  "page_number": 1,
+  "width": 612.0,
+  "height": 792.0,
+  "fields": {
+    "formFillingDate.day": {
+      "region": [
+        0.0969499,
+        0.0993266,
+        0.1481481,
+        0.1287879
+      ],
+      "kind": "word",
+      "targets": [
+        "formFillingDate.day"
+      ]
+    },
+    "formFillingDate.month": {
+      "region": [
+        0.1492375,
+        0.0993266,
+        0.204793,
+        0.1287879
+      ],
+      "kind": "word",
+      "targets": [
+        "formFillingDate.month"
+      ]
+    },
+    "formFillingDate.year": {
+      "region": [
+        0.204793,
+        0.0993266,
+        0.3039216,
+        0.1287879
+      ],
+      "kind": "word",
+      "targets": [
+        "formFillingDate.year"
+      ]
+    },
+    "formReceiptDateAtClinic.day": {
+      "region": [
+        0.3398693,
+        0.1035354,
+        0.3910675,
+        0.1321549
+      ],
+      "kind": "word",
+      "targets": [
+        "formReceiptDateAtClinic.day"
+      ]
+    },
+    "formReceiptDateAtClinic.month": {
+      "region": [
+        0.3910675,
+        0.1035354,
+        0.4455338,
+        0.1321549
+      ],
+      "kind": "word",
+      "targets": [
+        "formReceiptDateAtClinic.month"
+      ]
+    },
+    "formReceiptDateAtClinic.year": {
+      "region": [
+        0.4455338,
+        0.1035354,
+        0.543573,
+        0.1321549
+      ],
+      "kind": "word",
+      "targets": [
+        "formReceiptDateAtClinic.year"
+      ]
+    },
+    "dateOfInjury.day": {
+      "region": [
+        0.3986928,
+        0.2020202,
+        0.4455338,
+        0.2314815
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfInjury.day"
+      ]
+    },
+    "dateOfInjury.month": {
+      "region": [
+        0.4455338,
+        0.2020202,
+        0.4956427,
+        0.2314815
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfInjury.month"
+      ]
+    },
+    "dateOfInjury.year": {
+      "region": [
+        0.4956427,
+        0.2020202,
+        0.5849673,
+        0.2314815
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfInjury.year"
+      ]
+    },
+    "lastName": {
+      "region": [
+        0.6699346,
+        0.2878788,
+        0.9019608,
+        0.3232323
+      ],
+      "kind": "word",
+      "targets": [
+        "lastName"
+      ]
+    },
+    "firstName": {
+      "region": [
+        0.4095861,
+        0.2878788,
+        0.6514161,
+        0.3232323
+      ],
+      "kind": "word",
+      "targets": [
+        "firstName"
+      ]
+    },
+    "idNumber": {
+      "region": [
+        0.1089325,
+        0.2988215,
+        0.3671024,
+        0.3249158
+      ],
+      "kind": "word",
+      "targets": [
+        "idNumber"
+      ]
+    },
+    "dateOfBirth.day": {
+      "region": [
+        0.2734205,
+        0.3409091,
+        0.3202614,
+        0.3695286
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfBirth.day"
+      ]
+    },
+    "dateOfBirth.month": {
+      "region": [
+        0.3202614,
+        0.3409091,
+        0.3703704,
+        0.3695286
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfBirth.month"
+      ]
+    },
+    "dateOfBirth.year": {
+      "region": [
+        0.3703704,
+        0.3409091,
+        0.459695,
+        0.3695286
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfBirth.year"
+      ]
+    },
+    "street_or_poBox": {
+      "region": [
+        0.66122,
+        0.4208754,
+        0.9095861,
+        0.4452862
+      ],
+      "kind": "word",
+      "targets": [
+        "address.street",
+        "address.poBox"
+      ]
+    },
+    "address.houseNumber": {
+      "region": [
+        0.5686275,
+        0.4208754,
+        0.6601307,
+        0.4452862
+      ],
+      "kind": "word",
+      "targets": [
+        "address.houseNumber"
+      ]
+    },
+    "address.entrance": {
+      "region": [
+        0.4945534,
+        0.4208754,
+        0.5675381,
+        0.4452862
+      ],
+      "kind": "word",
+      "targets": [
+        "address.entrance"
+      ]
+    },
+    "address.apartment": {
+      "region": [
+        0.4030501,
+        0.4208754,
+        0.4934641,
+        0.4452862
+      ],
+      "kind": "word",
+      "targets": [
+        "address.apartment"
+      ]
+    },
+    "address.city": {
+      "region": [
+        0.167756,
+        0.4208754,
+        0.4019608,
+        0.4452862
+      ],
+      "kind": "word",
+      "targets": [
+        "address.city"
+      ]
+    },
+    "address.postalCode": {
+      "region": [
+        0.0751634,
+        0.4208754,
+        0.1666667,
+        0.4452862
+      ],
+      "kind": "word",
+      "targets": [
+        "address.postalCode"
+      ]
+    },
+    "mobilePhone": {
+      "region": [
+        0.1623094,
+        0.462963,
+        0.4030501,
+        0.4890572
+      ],
+      "kind": "word",
+      "targets": [
+        "mobilePhone"
+      ]
+    },
+    "landlinePhone": {
+      "region": [
+        0.5849673,
+        0.462963,
+        0.8202614,
+        0.4890572
+      ],
+      "kind": "word",
+      "targets": [
+        "landlinePhone"
+      ]
+    },
+    "injury_date_repeat": {
+      "region": [
+        0.6873638,
+        0.5412458,
+        0.8485839,
+        0.5614478
+      ],
+      "kind": "word",
+      "targets": [
+        "dateOfInjury.day",
+        "dateOfInjury.month",
+        "dateOfInjury.year"
+      ]
+    },
+    "timeOfInjury": {
+      "region": [
+        0.5174292,
+        0.5412458,
+        0.6350763,
+        0.5614478
+      ],
+      "kind": "word",
+      "targets": [
+        "timeOfInjury"
+      ]
+    },
+    "jobType": {
+      "region": [
+        0.0980392,
+        0.5412458,
+        0.412854,
+        0.5614478
+      ],
+      "kind": "word",
+      "targets": [
+        "jobType"
+      ]
+    },
+    "accidentLocation.other_text": {
+      "region": [
+        0.0936819,
+        0.5757576,
+        0.1525054,
+        0.5942761
+      ],
+      "kind": "word",
+      "targets": [
+        "accidentLocation"
+      ]
+    },
+    "accidentAddress": {
+      "region": [
+        0.0893246,
+        0.6127946,
+        0.9019608,
+        0.6346801
+      ],
+      "kind": "word",
+      "targets": [
+        "accidentAddress"
+      ]
+    },
+    "accidentDescription.line1": {
+      "region": [
+        0.1002179,
+        0.6380471,
+        0.7015251,
+        0.6599327
+      ],
+      "kind": "word",
+      "targets": [
+        "accidentDescription"
+      ]
+    },
+    "accidentDescription.line2": {
+      "region": [
+        0.1002179,
+        0.6607744,
+        0.8976035,
+        0.6826599
+      ],
+      "kind": "word",
+      "targets": [
+        "accidentDescription"
+      ]
+    },
+    "injuredBodyPart": {
+      "region": [
+        0.0893246,
+        0.7003367,
+        0.9030501,
+        0.71633
+      ],
+      "kind": "word",
+      "targets": [
+        "injuredBodyPart"
+      ]
+    },
+    "signature": {
+      "region": [
+        0.0893246,
+        0.8223906,
+        0.2973856,
+        0.8417508
+      ],
+      "kind": "word",
+      "targets": [
+        "signature"
+      ]
+    },
+    "medical_combined_codes": {
+      "region": [
+        0.375817,
+        0.9326599,
+        0.6143791,
+        0.9537037
+      ],
+      "kind": "word",
+      "targets": [
+        "medicalInstitutionFields.natureOfAccident"
+      ]
+    },
+    "gender.male": {
+      "region": [
+        0.8246187,
+        0.3552189,
+        0.8409586,
+        0.3686869
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "gender"
+      ],
+      "label": "זכר"
+    },
+    "gender.female": {
+      "region": [
+        0.7440087,
+        0.3552189,
+        0.7603486,
+        0.3686869
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "gender"
+      ],
+      "label": "נקבה"
+    },
+    "accidentLocation.factory": {
+      "region": [
+        0.788671,
+        0.5791246,
+        0.8061002,
+        0.5934343
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "accidentLocation"
+      ],
+      "label": "במפעל"
+    },
+    "accidentLocation.road_work": {
+      "region": [
+        0.7135076,
+        0.5791246,
+        0.7309368,
+        0.5934343
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "accidentLocation"
+      ],
+      "label": "ת. דרכים בעבודה"
+    },
+    "accidentLocation.commute": {
+      "region": [
+        0.5784314,
+        0.5791246,
+        0.5958606,
+        0.5934343
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "accidentLocation"
+      ],
+      "label": "ת. דרכים בדרך לעבודה/מהעבודה"
+    },
+    "accidentLocation.no_vehicle": {
+      "region": [
+        0.3474946,
+        0.5791246,
+        0.3649237,
+        0.5934343
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "accidentLocation"
+      ],
+      "label": "תאונה בדרך ללא רכב"
+    },
+    "accidentLocation.other": {
+      "region": [
+        0.1884532,
+        0.5791246,
+        0.2058824,
+        0.5934343
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "accidentLocation"
+      ],
+      "label": "אחר"
+    },
+    "health.member": {
+      "region": [
+        0.8572985,
+        0.8922559,
+        0.8747277,
+        0.9057239
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.healthFundMember"
+      ],
+      "label": "חבר בקופת חולים"
+    },
+    "health.clalit": {
+      "region": [
+        0.6688453,
+        0.8922559,
+        0.6862745,
+        0.9057239
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.healthFundMember"
+      ],
+      "label": "כללית"
+    },
+    "health.meuhedet": {
+      "region": [
+        0.5958606,
+        0.8922559,
+        0.6132898,
+        0.9057239
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.healthFundMember"
+      ],
+      "label": "מאוחדת"
+    },
+    "health.maccabi": {
+      "region": [
+        0.5087146,
+        0.8922559,
+        0.5261438,
+        0.9057239
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.healthFundMember"
+      ],
+      "label": "מכבי"
+    },
+    "health.leumit": {
+      "region": [
+        0.4422658,
+        0.8922559,
+        0.459695,
+        0.9057239
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.healthFundMember"
+      ],
+      "label": "לאומית"
+    },
+    "health.not_member": {
+      "region": [
+        0.8572985,
+        0.9132997,
+        0.8747277,
+        0.9267677
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.healthFundMember"
+      ],
+      "label": "הנפגע אינו חבר בקופת חולים"
+    },
+    "medical.checked": {
+      "region": [
+        0.8572985,
+        0.9326599,
+        0.8747277,
+        0.9469697
+      ],
+      "kind": "selection_mark",
+      "targets": [
+        "medicalInstitutionFields.natureOfAccident"
+      ],
+      "label": "מהות התאונה (אבחנות רפואיות)"
+    }
+  },
+  "anchors": [
+    {
+      "text": "משפחה",
+      "region": [
+        0.8006536,
+        0.273569,
+        0.8779956,
+        0.2895623
+      ]
+    },
+    {
+      "text": "פרטי",
+      "region": [
+        0.5827887,
+        0.273569,
+        0.6470588,
+        0.2895623
+      ]
+    },
+    {
+      "text": "הפגיעה",
+      "region": [
+        0.6993464,
+        0.1994949,
+        0.8082789,
+        0.2154882
+      ]
+    },
+    {
+      "text": "כתובת",
+      "region": [
+        0.8115468,
+        0.3872054,
+        0.8714597,
+        0.4015152
+      ]
+    },
+    {
+      "text": "התאונה",
+      "region": [
+        0.7647059,
+        0.506734,
+        0.8638344,
+        0.5218855
+      ]
+    },
+    {
+      "text": "הצהרה",
+      "region": [
+        0.8191721,
+        0.7323232,
+        0.8747277,
+        0.7491582
+      ]
+    },
+    {
+      "text": "הרפואי",
+      "region": [
+        0.6938998,
+        0.8745791,
+        0.8485839,
+        0.8905724
+      ]
+    }
+  ]
+}

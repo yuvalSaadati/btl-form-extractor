@@ -1,0 +1,49 @@
+{
+  "lastName": "Barak",
+  "firstName": "Anna",
+  "idNumber": "000143230",
+  "gender": "נקבה",
+  "dateOfBirth": {
+    "day": "25",
+    "month": "02",
+    "year": "1986"
+  },
+  "address": {
+    "street": "Olive",
+    "houseNumber": "10",
+    "entrance": "B",
+    "apartment": "26",
+    "city": "Ashkelon",
+    "postalCode": "1848731",
+    "poBox": ""
+  },
+  "landlinePhone": "030007579",
+  "mobilePhone": "0500004563",
+  "jobType": "Technician",
+  "dateOfInjury": {
+    "day": "01",
+    "month": "02",
+    "year": "2024"
+  },
+  "timeOfInjury": "10:15",
+  "accidentLocation": "אחר",
+  "accidentAddress": "12 Palm Street, Ashkelon",
+  "accidentDescription": "Injured while lifting a box",
+  "injuredBodyPart": "Right hand",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "02",
+    "month": "02",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "03",
+    "month": "02",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "כללית",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "1234"
+  }
+}

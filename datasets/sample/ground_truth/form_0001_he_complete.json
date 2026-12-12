@@ -1,0 +1,49 @@
+{
+  "lastName": "לוי",
+  "firstName": "נועה",
+  "idNumber": "000292573",
+  "gender": "נקבה",
+  "dateOfBirth": {
+    "day": "05",
+    "month": "04",
+    "year": "1981"
+  },
+  "address": {
+    "street": "הדקל",
+    "houseNumber": "72",
+    "entrance": "A",
+    "apartment": "23",
+    "city": "רחובות",
+    "postalCode": "4698379",
+    "poBox": ""
+  },
+  "landlinePhone": "030003811",
+  "mobilePhone": "0500003582",
+  "jobType": "אריזה",
+  "dateOfInjury": {
+    "day": "13",
+    "month": "01",
+    "year": "2024"
+  },
+  "timeOfInjury": "08:00",
+  "accidentLocation": "תאונה בדרך ללא רכב",
+  "accidentAddress": "רחוב הדקל 12 אשקלון",
+  "accidentDescription": "החלקתי בזמן העבודה ונפלתי",
+  "injuredBodyPart": "יד ימין",
+  "signature": "TEST",
+  "formFillingDate": {
+    "day": "14",
+    "month": "01",
+    "year": "2024"
+  },
+  "formReceiptDateAtClinic": {
+    "day": "15",
+    "month": "01",
+    "year": "2024"
+  },
+  "medicalInstitutionFields": {
+    "healthFundMember": "הנפגע אינו חבר בקופת חולים",
+    "natureOfAccident": "",
+    "medicalDiagnoses": "5678"
+  }
+}
